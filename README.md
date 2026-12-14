@@ -284,7 +284,7 @@ Ensure that your runtimes on the lambda server are recorded below.
 | `pg_normalized_batch`  |                           |                           | 
 | `pg_denormalized`      |                           |                           | 
 
-Then upload a link to your forked github repo on sakai.
+Then upload a link to your forked github repo on Canvas.
 
 > **GRADING NOTE:**
 > It is not enough to just get passing test cases for this assignment in order to get full credit.
